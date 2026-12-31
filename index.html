@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Biplane Ace</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">SCORE</span><span id="scoreVal">0</span></div>
+        <div class="pill"><span class="lbl">WAVE</span><span id="waveVal">1</span></div>
+        <div class="pill"><span class="lbl">HULL</span><span id="hpVal">5</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">0</span></div>
+        <button id="muteBtn" class="icon-btn" type="button" aria-label="Toggle Sound">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">BIPLANE ACE</h1>
+        <p id="ovSub">Pilot your vintage tri-wing through sunset skies. Dodge flak, blast rival aces, and topple dreadnought blimps!</p>
+        <div class="controls-hint">W/S or Up/Down: Pitch &bull; Space/Click: Fire &bull; Shift/Double-Tap: Barrel Roll</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">TAKE OFF</button>
+          <button id="adBtn" class="btn gold hidden" type="button">REPAIR HULL (AD)</button>
+        </div>
+      </div>
+    </div>
+    <div id="touchControls">
+      <button id="btnUp" class="touch-btn" type="button">UP</button>
+      <button id="btnDown" class="touch-btn" type="button">DOWN</button>
+      <button id="btnRoll" class="touch-btn accent" type="button">ROLL</button>
+      <button id="btnFire" class="touch-btn fire" type="button">FIRE</button>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
